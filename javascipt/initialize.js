@@ -1,6 +1,6 @@
 // center game area
-let screenX = Window.innerWidth;
-let screenY = Window.innerHeight;
+let screenX = window.innerWidth;
+let screenY = window.innerHeight;
 
 offset[0] = (screenX - width) / 2;
 offset[1] = (screenY - height) / 2;
