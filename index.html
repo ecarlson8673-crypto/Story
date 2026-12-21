@@ -3,6 +3,10 @@
     <link rel="stylesheet" href="styles.css">
     <title>Story</title>
     <body>
+        <!-- area where game is played on screen. only part of screen used so I do not have to figure out how to resize the for any screen -->
+        <div id="gameArea"></div>
+        <div id="ex">the</div>
+        
         <div id="pictures">
             <div id="character">
                 <div id="playerOuter"></div>
@@ -26,11 +30,6 @@
                 <div id="leftTorch"></div>
             </div>
         </div>
-
-        <!-- area where game is played on screen. only part of screen used so I do not have to figure out how to resize the for any screen -->
-        <div id="gameArea"></div>
-        <div id="ex">the</div>
-
     </body>
     <script>
         // hide elements at beginning
@@ -43,8 +42,12 @@
         // off set so 0, 0 is the top left of the game area
         var offset = [];
 
+        // size of game area
+        var height = 400;
+        var width = 800;
+
     </script>
     <script src="javascipt/initialize.js"></script>
-    <!--<script src="javascipt/textPictures.js"></script>
-    <script src="javascipt/movePlayer.js"></script>-->
+    <script src="javascipt/textPictures.js"></script>
+    <script src="javascipt/movePlayer.js"></script>
 </html>
