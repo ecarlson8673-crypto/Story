@@ -7,11 +7,12 @@ body {
     width: 800px;
     height: 400px;
     background-color: rgb(180, 180, 200);
+    z-index: -1;
 }
 
 .text {
     position: absolute;
-    
+
 }
 
 #ex {
