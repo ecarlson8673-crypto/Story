@@ -1,4 +1,4 @@
-document.addEventListener("mousemove", mouseMove());
+/*document.addEventListener("mousemove", mouseMove());
 function mouseMove() {
 
 }
@@ -6,4 +6,4 @@ function mouseMove() {
 document.addEventListener("mouseup", mouseUp());
 function mouseUp() {
     
-}
+}*/
