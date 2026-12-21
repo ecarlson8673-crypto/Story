@@ -1,3 +1,4 @@
 {
+    // center game area
     
 }
