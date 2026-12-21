@@ -24,14 +24,14 @@ document.getElementById("face3").innerHTML =
 `<pre>
 ^__^
 \\00/
- \/
+ \\/
 </pre>`;
 
 document.getElementById("face4").innerHTML = 
 `<pre>
  __
-/00\
-\--/
+/00\\
+\\--/
 </pre>`;
 
 document.getElementById("face5").innerHTML = 
@@ -43,21 +43,21 @@ document.getElementById("face5").innerHTML =
 
 document.getElementById("face6").innerHTML = 
 `<pre>
- \/
+ \\/
 [00]
 ----
 </pre>`;
 
 document.getElementById("thinSpike").innerHTML = 
 `<pre>
- /\
-//\\
+ /\\
+//\\\\
 </pre>`;
 
 document.getElementById("wideSpike").innerHTML =
 `<pre>
-\
 \\
+\\\\
 //
 /
 </pre>`;
