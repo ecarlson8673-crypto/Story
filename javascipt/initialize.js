@@ -1,7 +1,7 @@
 {
     // center game area
-    let screenX = window.innerWidth;
-    let screenY = window.innerHeight;
+    let screenX = Window.innerWidth;
+    let screenY = Window.innerHeight;
 
     offset[0] = (screenX - 800) / 2;
     offset[1] = (screenY - 400) / 2;
