@@ -25,10 +25,22 @@
                 <div id="rightTorch"></div>
                 <div id="leftTorch"></div>
             </div>
-
-
         </div>
+
+        <!-- area where game is played on screen. only part of screen used so I do not have to figure out how to resize the for any screen -->
+        <div id="gameArea"></div>
+
     </body>
+    <script>
+        // hide elements at beginning
+        document.getElementById("pictures").style.display = "none";
+
+        // global variables
+        // position of character
+        playerPosition = [];
+
+    </script>
+    <script src="javascript/initialize.js"></script>
     <script src="javascipt/textPictures.js"></script>
     <script src="javascipt/movePlayer.js"></script>
 </html>
