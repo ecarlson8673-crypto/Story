@@ -61,3 +61,33 @@ document.getElementById("wideSpike").innerHTML =
 //
 /
 </pre>`;
+
+document.getElementById("straightTorch").innerHTML =
+`<pre>
+woi
+sjd
+|||
+|||
+|||
+|||
+</pre>`;
+
+document.getElementById("leftTorch").innerHTML =
+`<pre>
+lkj
+ ox\
+  \\\
+   \\\
+    \\
+     \
+</pre>`;
+
+document.getElementById("rightTorch").innerHTML =
+`<pre>
+   rsl
+  /lk
+ ///
+///
+//
+/
+</pre>`;
