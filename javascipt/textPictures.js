@@ -75,11 +75,11 @@ sjd
 document.getElementById("leftTorch").innerHTML =
 `<pre>
 lkj
- ox\
-  \\\
-   \\\
-    \\
-     \
+ ox\\
+  \\\\\\
+   \\\\\\
+    \\\\
+     \\
 </pre>`;
 
 document.getElementById("rightTorch").innerHTML =

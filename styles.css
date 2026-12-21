@@ -10,3 +10,9 @@ body {
     height: 400px;
     background-color: rgb(180, 180, 200);
 }
+
+#ex {
+    z-index: 10;
+    border-style: solid;
+    border-color: rgb(255, 255, 255);
+}
