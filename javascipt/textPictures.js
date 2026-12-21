@@ -23,7 +23,7 @@ document.getElementById("face2").innerHTML =
 document.getElementById("face3").innerHTML = 
 `<pre>
 ^__^
-\00/
+\\00/
  \/
 </pre>`;
 
