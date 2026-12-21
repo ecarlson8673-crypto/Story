@@ -12,6 +12,8 @@ body {
 }
 
 #ex {
+    position: aboslute;
+    bottom: 0px;
     z-index: 10;
     border-style: solid;
     border-color: rgb(255, 255, 255);
