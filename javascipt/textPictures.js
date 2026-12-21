@@ -47,3 +47,17 @@ document.getElementById("face6").innerHTML =
 [00]
 ----
 </pre>`;
+
+document.getElementById("thinSpike").innerHTML = 
+`<pre>
+ /\
+//\\
+</pre>`;
+
+document.getElementById("wideSpike").innerHTML =
+`<pre>
+\
+\\
+//
+/
+</pre>`;
