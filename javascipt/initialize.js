@@ -13,4 +13,5 @@
     document.getElementById("playerOuter").style.display = "";
     document.getElementById("playerOuter").style.left = `${screenX / 2}px`;
     document.getElementById("playerOuter").style.top = `${screenY / 2}px`;
+    document.getElementById("ex").innerHTML = "worked " + screenX;
 }
