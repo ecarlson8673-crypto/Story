@@ -21,5 +21,5 @@ let face = document.getElementById(`face${i}`);
 let faceWidth = face.getBoundingClientRect().width;
 let faceHeight = face.getBoundingClientRect().height;
 face.style.display = "";
-face.style.left = `${(faceWidth / 2) + (characterWidth / 2) + offset[0]}px`;
-face.style.top = `${(faceHeight / 2) + (characterHeight / 2) + offset[1] + height - characterHeight}px`;
+face.style.left = `${(characterWidth / 2) + offset[0] - (faceWidth / 2)}px`;
+face.style.top = `${(characterHeight / 2) + offset[1] + height - characterHeight - (faceHeight / 2)}px`;
