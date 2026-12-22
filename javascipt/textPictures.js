@@ -1,85 +1,63 @@
 document.getElementById("face1").innerHTML = 
-`<pre>
- __
+`<pre> __
 (00)
-----
-</pre>`;
+----</pre>`;
 
 document.getElementById("face2").innerHTML = 
-`<pre>
- __
+`<pre> __
 [00]
- ''
-</pre>`;
+ ''</pre>`;
 
 document.getElementById("face3").innerHTML = 
-`<pre>
-^__^
+`<pre>^__^
 \\00/
- \\/
-</pre>`;
+ \\/</pre>`;
 
 document.getElementById("face4").innerHTML = 
-`<pre>
- __
+`<pre> __
 /00\\
-\\--/
-</pre>`;
+\\--/</pre>`;
 
 document.getElementById("face5").innerHTML = 
-`<pre>
- __
+`<pre> __
 [00]
- ||
-</pre>`;
+ ||</pre>`;
 
 document.getElementById("face6").innerHTML = 
-`<pre>
- \\/
+`<pre> \\/
 [00]
-----
-</pre>`;
+----</pre>`;
 
 document.getElementById("thinSpike").innerHTML = 
-`<pre>
- /\\
-//\\\\
-</pre>`;
+`<pre> /\\
+//\\\\</pre>`;
 
 document.getElementById("wideSpike").innerHTML =
-`<pre>
-\\
+`<pre>\\
 \\\\
 //
-/
-</pre>`;
+/</pre>`;
 
 document.getElementById("straightTorch").innerHTML =
-`<pre>
-woi
+`<pre>woi
 sjd
 |||
 |||
 |||
-|||
-</pre>`;
+|||</pre>`;
 
 document.getElementById("leftTorch").innerHTML =
-`<pre>
-lkj
+`<pre>lkj
  ox\\
   \\\\\\
    \\\\\\
     \\\\
-     \\
-</pre>`;
+     \\</pre>`;
 
 document.getElementById("rightTorch").innerHTML =
-`<pre>
-   rsl
+`<pre>   rsl
   /lk
  ///
 ///
 //
-/
-</pre>`;
+/</pre>`;
