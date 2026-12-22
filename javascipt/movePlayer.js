@@ -1,4 +1,4 @@
-document.addEventListener("mousemove", mouseMove());
+document.addEventListener("mousemove", mouseMove);
 function mouseMove(event) {
     mouse[0] = event.clientX;
     mouse[1] = event.clientY;
@@ -6,7 +6,7 @@ function mouseMove(event) {
     document.getElementById("ex").innerHTML = mouse;
 }
 
-document.addEventListener("mouseup", mouseUp());
+document.addEventListener("mouseup", mouseUp);
 function mouseUp() {
     
 }
