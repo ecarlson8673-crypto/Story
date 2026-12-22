@@ -8,13 +8,16 @@ offset[1] = (screenY - height) / 2;
 document.getElementById("gameArea").style.left = `${offset[0]}px`;
 document.getElementById("gameArea").style.top = `${offset[1]}px`;
 
-// center character for test
+// start character
 let character = document.getElementById("playerOuter");
 character.style.display = "";
-character.style.left = `${offset[0]}px`;
 let characterHeight = character.getBoundingClientRect().height;
 let characterWidth = character.getBoundingClientRect().width;
+character.style.left = `${offset[0]}px`;
 character.style.top = `${offset[1] + height - characterHeight}px`;
+
+playerPosition[0] = offset[1] + height - characterHeight + 23;
+playerPosition[1] = offset[0] + 23;
 
 let i = Math.ceil(Math.random() * 6);
 let face = document.getElementById(`face${i}`);
