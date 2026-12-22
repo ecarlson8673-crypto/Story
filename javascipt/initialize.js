@@ -21,7 +21,7 @@ playerPosition[1] = offset[0] + 23;
 
 let i = Math.ceil(Math.random() * 6);
 let face = document.getElementById(`face${i}`);
-let faceLeft = character.getBoundingClientRect().left + 10;
+let faceLeft = character.getBoundingClientRect().left + 11;
 let faceTop = character.getBoundingClientRect().top - 3;
 face.style.display = "";
 face.style.left = `${faceLeft}px`;
