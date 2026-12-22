@@ -16,8 +16,8 @@ let characterWidth = character.getBoundingClientRect().width;
 character.style.left = `${offset[0]}px`;
 character.style.top = `${offset[1] + height - characterHeight}px`;
 
-playerPosition[0] = offset[1] + height - characterHeight + 23;
-playerPosition[1] = offset[0] + 23;
+playerPosition[0] = offset[0] + 23;
+playerPosition[1] = offset[1] + height - characterHeight + 23;
 
 let i = Math.ceil(Math.random() * 6);
 let face = document.getElementById(`face${i}`);
