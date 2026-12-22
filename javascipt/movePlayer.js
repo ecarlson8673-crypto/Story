@@ -12,6 +12,10 @@ function mouseUp() {
     let yAmount = mouse[1] - playerPosition[1];
 
     let hypot = Math.hypot(xAmount, yAmount);
+    let angle = Math.atan(yAmount / xAmount);
 
-    document.getElementById("ex").innerHTML = hypot;
+    xAmount = Math.cos(angle);
+    yAmount = Math.sin(angle);
+
+    document.getElementById("ex").innerHTML = "Angle: " + angle + " move by X: " + xAmount + " Y: " + yAmount;
 }
