@@ -23,7 +23,7 @@ function mouseUp() {
     let angle = Math.atan2(yAmount, xAmount);
 
     xAmount = Math.cos(angle) * 10;
-    yAmount = -Math.sin(angle) * 10;
+    yAmount = Math.sin(angle) * 10;
 
     // character is now moving
     moving = true;
@@ -35,11 +35,11 @@ function mouseUp() {
 setInterval(movePlayer, 100);
 function movePlayer() {
     if (moving == true) {
-        playerPosition[0] = playerPosition[0] - xAmount;
-        playerPosition[1] = playerPosition[1] - yAmount;
+        playerPosition[0] = playerPosition[0] + xAmount;
+        playerPosition[1] = playerPosition[1] + yAmount;
 
-        xAmount = xAmount - gravity[0];
-        yAmount = yAmount - gravity[1];
+        xAmount = xAmount + gravity[0];
+        yAmount = yAmount + gravity[1];
 
         positionPlayer(playerPosition[0], playerPosition[1]);
     }
