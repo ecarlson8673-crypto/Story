@@ -1,11 +1,3 @@
-document.getElementById("playerOuter").innerHTML = 
-`<pre>
-.______.
-|      |
-|      |
-|______|
-</pre>`;
-
 document.getElementById("face1").innerHTML = 
 `<pre>
  __
