@@ -41,4 +41,11 @@ function movePlayer() {
 function positionPlayer(x, y) {
     let character = document.getElementById("playerOuter");
     let face = document.getElementById(currentFace);
+
+    // update screen of player position
+    character.style.left = x - 23;
+    character.style.top = y - 23;
+    
+    face.style.left = x + 11;
+    face.style.top = y - 3;
 }
