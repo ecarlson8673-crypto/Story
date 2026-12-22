@@ -13,8 +13,8 @@ function mouseUp() {
 
     let angle = Math.atan2(yAmount / greatest, xAmount / greatest);
 
-    xAmount = Math.cos(angle);
-    yAmount = Math.sin(angle);
+    /*xAmount = Math.cos(angle);
+    yAmount = Math.sin(angle);*/
 
-    document.getElementById("ex").innerHTML = "Angle: " + angle + " move by X: " + xAmount + " Y: " + yAmount;
+    document.getElementById("ex").innerHTML = "Angle: " + angle + " X: " + xAmount + " Y: " + yAmount;
 }
