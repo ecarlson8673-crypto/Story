@@ -9,6 +9,9 @@ function mouseMove(event) {
 let xAmount = 0;
 let yAmount = 0;
 
+// check if character should be moving
+let moving = false;
+
 // check if mouse is released after press
 document.addEventListener("mouseup", mouseUp);
 function mouseUp() {
@@ -22,19 +25,24 @@ function mouseUp() {
     xAmount = Math.cos(angle) * 10;
     yAmount = -Math.sin(angle) * 10;
 
+    // character is now moving
+    moving = true;
+
     document.getElementById("ex").innerHTML = "Angle: " + angle + " X: " + xAmount + " Y: " + yAmount;
 }
 
 // move the character if needed
 setInterval(movePlayer, 100);
 function movePlayer() {
-    playerPosition[0] = playerPosition[0] - xAmount;
-    playerPosition[1] = playerPosition[1] - yAmount;
+    if (moving == true) {
+        playerPosition[0] = playerPosition[0] - xAmount;
+        playerPosition[1] = playerPosition[1] - yAmount;
 
-    xAmount = xAmount - gravity[0];
-    yAmount = yAmount - gravity[1];
+        xAmount = xAmount - gravity[0];
+        yAmount = yAmount - gravity[1];
 
-    positionPlayer(playerPosition[0], playerPosition[1]);
+        positionPlayer(playerPosition[0], playerPosition[1]);
+    }
 }
 
 // function to change position of player
