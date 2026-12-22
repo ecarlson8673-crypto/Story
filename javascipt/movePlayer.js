@@ -8,10 +8,10 @@ function mouseMove(event) {
 
 document.addEventListener("mouseup", mouseUp);
 function mouseUp() {
-    let xAmount = mouse[0] + playerPosition[0];
-    let yAmount = mouse[1] + playerPosition[1];
+    let xAmount = mouse[0] - playerPosition[0];
+    let yAmount = mouse[1] - playerPosition[1];
 
-    let hypot = Math.hypot(yAmount, xAmount);
+    let hypot = Math.hypot(xAmount, yAmount);
 
     document.getElementById("ex").innerHTML = hypot;
 }
