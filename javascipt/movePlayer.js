@@ -28,11 +28,11 @@ function mouseUp() {
 // move the character if needed
 setInterval(movePlayer, 100);
 function movePlayer() {
-    playerPosition[0] = playerPosition[0] + xAmount;
-    playerPosition[1] = playerPosition[1] + yAmount;
+    playerPosition[0] = playerPosition[0] - xAmount;
+    playerPosition[1] = playerPosition[1] - yAmount;
 
-    xAmount = xAmount + gravity[0];
-    yAmount = yAmount + gravity[1];
+    xAmount = xAmount - gravity[0];
+    yAmount = yAmount - gravity[1];
 
     positionPlayer(playerPosition[0], playerPosition[1]);
 }
