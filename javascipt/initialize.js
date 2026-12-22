@@ -9,9 +9,17 @@ document.getElementById("gameArea").style.left = `${offset[0]}px`;
 document.getElementById("gameArea").style.top = `${offset[1]}px`;
 
 // center character for test
-document.getElementById("playerOuter").style.display = "";
-document.getElementById("playerOuter").style.left = `${screenX / 2}px`;
-document.getElementById("playerOuter").style.top = `${screenY / 2}px`;
+let character = document.getElementById("playerOuter");
+character.style.display = "";
+character.style.left = `${offset[0]}px`;
+let characterHeight = character.getBoundingClientRect().height;
+let characterWidth = character.getBoundingClientRect().width;
+character.style.top = `${offset[1] + height - characterHeight}px`;
 
-
-document.getElementById("ex").innerHTML = "worked";
+let i = Math.ceil(Math.random() * 6);
+let face = document.getElementById(`face${i}`);
+let faceWidth = face.getBoundingClientRect().width;
+let faceHeight = face.getBoundingClientRect().height;
+face.style.display = "";
+face.style.left = `${(faceWidth / 2) + (characterWidth / 2) + offset[0]}px`;
+face.style.top = `${(faceHeight / 2) + (characterHeight / 2) + offset[1] + height - characterHeight}px`;
