@@ -18,8 +18,8 @@ character.style.top = `${offset[1] + height - characterHeight}px`;
 
 let i = Math.ceil(Math.random() * 6);
 let face = document.getElementById(`face${i}`);
-let faceLeft = character.getBoundingClientRect().left + 7;
-let faceTop = character.getBoundingClientRect().top - 7;
+let faceLeft = character.getBoundingClientRect().left + 6;
+let faceTop = character.getBoundingClientRect().top - 10;
 face.style.display = "";
 face.style.left = `${faceLeft}px`;
 face.style.top = `${faceTop}px`;
