@@ -12,7 +12,7 @@ function mouseUp() {
     let angle = Math.atan2(yAmount, xAmount);
 
     xAmount = Math.cos(angle);
-    yAmount = Math.sin(angle);
+    yAmount = -Math.sin(angle);
 
     document.getElementById("ex").innerHTML = "Angle: " + angle + " X: " + xAmount + " Y: " + yAmount;
 }
