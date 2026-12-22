@@ -1,3 +1,4 @@
+{
 // center game area
 let screenX = window.innerWidth;
 let screenY = window.innerHeight;
@@ -19,10 +20,10 @@ character.style.top = `${offset[1] + height - characterHeight}px`;
 playerPosition[0] = offset[0] + 23;
 playerPosition[1] = offset[1] + height - characterHeight + 23;
 
-let i = Math.ceil(Math.random() * 6);
-let face = document.getElementById(`face${i}`);
+let face = document.getElementById(currentFace);
 let faceLeft = character.getBoundingClientRect().left + 11;
 let faceTop = character.getBoundingClientRect().top - 3;
 face.style.display = "";
 face.style.left = `${faceLeft}px`;
 face.style.top = `${faceTop}px`;
+}

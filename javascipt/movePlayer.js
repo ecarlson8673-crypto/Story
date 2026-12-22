@@ -1,18 +1,44 @@
+// check if mouse moves
 document.addEventListener("mousemove", mouseMove);
 function mouseMove(event) {
     mouse[0] = event.clientX;
     mouse[1] = event.clientY;
 }
 
+// amount the character is moving by
+let xAmount = 0;
+let yAmount = 0;
+
+// check if mouse is released after press
 document.addEventListener("mouseup", mouseUp);
 function mouseUp() {
-    let xAmount = mouse[0] - playerPosition[0];
-    let yAmount = mouse[1] - playerPosition[1];
+    // find difference between mouse and player
+    xAmount = mouse[0] - playerPosition[0];
+    yAmount = mouse[1] - playerPosition[1];
 
+    // find amount to move in x and y durections
     let angle = Math.atan2(yAmount, xAmount);
 
-    xAmount = Math.cos(angle);
-    yAmount = -Math.sin(angle);
+    xAmount = Math.cos(angle) * 10;
+    yAmount = -Math.sin(angle) * 10;
 
     document.getElementById("ex").innerHTML = "Angle: " + angle + " X: " + xAmount + " Y: " + yAmount;
+}
+
+// move the character if needed
+setInterval(movePlayer, 100);
+function movePlayer() {
+    playerPosition[0] = playerPosition[0] + xAmount;
+    playerPosition[1] = playerPosition[1] + yAmount;
+
+    xAmount = xAmount + gravity[0];
+    yAmount = yAmount + gravity[1];
+
+    positionPlayer(playerPosition[0], playerPosition[1]);
+}
+
+// function to change position of player
+function positionPlayer(x, y) {
+    let character = document.getElementById("playerOuter");
+    let face = document.getElementById(currentFace);
 }
