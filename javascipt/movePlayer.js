@@ -43,9 +43,9 @@ function positionPlayer(x, y) {
     let face = document.getElementById(currentFace);
 
     // update screen of player position
-    character.style.left = x - 23;
-    character.style.top = y - 23;
+    character.style.left = `${x - 23}px`;
+    character.style.top = `${y - 23}px`;
     
-    face.style.left = x + 11;
-    face.style.top = y - 3;
+    face.style.left = `${x + 11}px`;
+    face.style.top = `${y - 3}px`;
 }
