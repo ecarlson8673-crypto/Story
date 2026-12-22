@@ -46,6 +46,6 @@ function positionPlayer(x, y) {
     character.style.left = `${x - 23}px`;
     character.style.top = `${y - 23}px`;
     
-    face.style.left = `${x + 11}px`;
-    face.style.top = `${y - 3}px`;
+    face.style.left = `${x + 11 - 23}px`;
+    face.style.top = `${y - 3 - 23}px`;
 }
