@@ -24,7 +24,7 @@ body {
 #doorOne {
     transform-origin: center;
     transform: rotate(90deg);
-    left: calc(50% - 325px);
+    left: calc(50% - 475px);
     top: calc(50% - 5px);
 }
 #doorTwo {
