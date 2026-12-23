@@ -22,8 +22,8 @@ function mouseUp() {
     // find amount to move in x and y durections
     let angle = Math.atan2(yAmount, xAmount);
 
-    xAmount = Math.cos(angle) * 10;
-    yAmount = Math.sin(angle) * 10;
+    xAmount = Math.cos(angle) * 15;
+    yAmount = Math.sin(angle) * 15;
 
     // character is now moving
     moving = true;
@@ -32,7 +32,7 @@ function mouseUp() {
 }
 
 // move the character if needed
-setInterval(movePlayer, 100); // 100
+setInterval(movePlayer, 50);
 function movePlayer() {
     if (moving == true) {
         playerPosition[0] = playerPosition[0] + xAmount;
