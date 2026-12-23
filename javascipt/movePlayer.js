@@ -15,6 +15,11 @@ let moving = false;
 // check if mouse is released after press
 document.addEventListener("mouseup", mouseUp);
 function mouseUp() {
+    // if the character is already moving then do not change the direction
+    if (moving == true) {
+        return;
+    }
+
     // find difference between mouse and player
     xAmount = mouse[0] - playerPosition[0];
     yAmount = mouse[1] - playerPosition[1];
