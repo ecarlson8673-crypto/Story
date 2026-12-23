@@ -42,6 +42,9 @@ function movePlayer() {
         yAmount = yAmount - gravity[1];
 
         positionPlayer(playerPosition[0], playerPosition[1]);
+
+        // check if player has hit a wall
+        moving = checkHit();
     }
 }
 
@@ -56,4 +59,29 @@ function positionPlayer(x, y) {
     
     face.style.left = `${x + 11 - 23}px`;
     face.style.top = `${y - 3 - 23}px`;
+}
+
+// function to check if character hit a wall
+function checkHit() {
+    let character = document.getElementById("playerOuter").getBoundingClientRect();
+    
+    // check if player hit top
+    if (playerPosition[1] < offset[1] + (character.height / 2)) {
+        return false;
+    }
+
+    // check if player hit bottom
+    if (playerPosition[1] > offset[1] + height - (character.height / 2)) {
+        return false;
+    }
+
+    // check if player hit left
+    if (playerPosition[0] < offset[0] + (character.width / 2)) {
+        return false;
+    }
+
+    // check if player hit right
+    if (playerPosition[0] < offset[0] + width - (character.width / 2)) {
+        return false;
+    }
 }
