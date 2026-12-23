@@ -22,10 +22,10 @@ body {
     height: 10px;
 }
 #doorOne {
-    /*transform-origin: center;
-    transform: rotate(90deg);*/
-    left: calc(50% - 405px);
-    top: calc(50% + 275px);
+    transform-origin: center;
+    transform: rotate(90deg);
+    left: calc(50% - 325px);
+    top: calc(50% - 5px);
 }
 #doorTwo {
     left: calc(50% - 75px);
@@ -35,7 +35,7 @@ body {
     transform-origin: center;
     transform: rotate(90deg);
     left: calc(50% + 325px);
-    top: calc(50% - 275px);
+    top: calc(50% - 5px);
 }
 #doorFour {
     left: calc(50% - 75px);
