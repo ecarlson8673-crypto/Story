@@ -88,4 +88,7 @@ function checkHit() {
         document.getElementById("ex").innerHTML = "right<br>" + playerPosition[0] + " < " + (offset[0] + width - (character.width / 2));
         return false;
     }
+
+    // else still go
+    return true;
 }
