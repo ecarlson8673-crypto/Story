@@ -27,6 +27,8 @@ function mouseUp() {
 
     // character is now moving
     moving = true;
+
+    document.getElementById("ex").innerHTML = xAmount + " y: " + yAmount;
 }
 
 // move the character if needed
