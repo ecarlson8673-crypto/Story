@@ -15,6 +15,13 @@ body {
     font-size: 10px;
 }
 
+.door {
+    position: absolute;
+    background-color: rgb(0, 0, 0);
+    width: 100px;
+    height: 10px;
+}
+
 #playerOuter {
     position: absolute;
     width: 40px;
