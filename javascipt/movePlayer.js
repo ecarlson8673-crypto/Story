@@ -71,25 +71,25 @@ function checkHit() {
     
     // check if player hit top
     if (playerPosition[1] < offset[1] + (character.height / 2)) {
-        positionPlayer(playerPosition[0], offset[1] + (character.height / 2));
+        positionPlayer(playerPosition[0] - xAmount, offset[1] + (character.height / 2));
         return false;
     }
 
     // check if player hit bottom
     if (playerPosition[1] > offset[1] + height - (character.height / 2)) {
-        positionPlayer(playerPosition[0], offset[1] + height - (character.height / 2));
+        positionPlayer(playerPosition[0] - xAmount, offset[1] + height - (character.height / 2));
         return false;
     }
 
     // check if player hit left
     if (playerPosition[0] < offset[0] + (character.width / 2)) {
-        positionPlayer(offset[0] + (character.width / 2), playerPosition[1]);
+        positionPlayer(offset[0] + (character.width / 2), playerPosition[1] - yAmount);
         return false;
     }
 
     // check if player hit right
     if (playerPosition[0] > offset[0] + width - (character.width / 2)) {
-        positionPlayer(offset[0] + width - (character.width / 2), posiitonPlayer[1]);
+        positionPlayer(offset[0] + width - (character.width / 2), posiitonPlayer[1] - yAmount);
         return false;
     }
 
