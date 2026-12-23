@@ -83,3 +83,8 @@ document.getElementById("rightTorch").innerHTML =
 //
 /
 </pre>`;
+
+document.getElementById("gravityDirection").innerHTML =
+`<pre>
+-->
+</pre>`
