@@ -84,7 +84,7 @@ function checkHit() {
     }
 
     // check if player hit right
-    if (playerPosition[0] < offset[0] + width - (character.width / 2)) {
+    if (playerPosition[0] > offset[0] + width - (character.width / 2)) {
         document.getElementById("ex").innerHTML = "right<br>" + playerPosition[0] + " < " + (offset[0] + width - (character.width / 2));
         return false;
     }
