@@ -67,21 +67,25 @@ function checkHit() {
     
     // check if player hit top
     if (playerPosition[1] < offset[1] + (character.height / 2)) {
+        document.getElementById("ex").innerHTML = playerPosition[1] + " < " + (offset[1] + (character.height / 2));
         return false;
     }
 
     // check if player hit bottom
     if (playerPosition[1] > offset[1] + height - (character.height / 2)) {
+        document.getElementById("ex").innerHTML = playerPosition[1] + " > " + (offset[1] + height - (character.height / 2));
         return false;
     }
 
     // check if player hit left
     if (playerPosition[0] < offset[0] + (character.width / 2)) {
+        document.getElementById("ex").innerHTML = playerPosition[0] + " < " + (offset[0] + (character.width / 2));
         return false;
     }
 
     // check if player hit right
     if (playerPosition[0] < offset[0] + width - (character.width / 2)) {
+        document.getElementById("ex").innerHTML = playerPosition[0] + " < " + (offset[0] + width - (character.width / 2));
         return false;
     }
 }
