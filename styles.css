@@ -52,6 +52,22 @@ body {
     border-color: rgb(0, 0, 0);
 }
 
+.obsticle {
+    position: absolute;
+    background-color: rgb(170, 170, 180);
+    border-style: solid;
+    border-color: rgb(100, 100, 100);
+    border-width: 5px;
+}
+
+/* room 0 */
+#obsticle01 {
+    left: 10px;
+    top: 10px;
+    width: 100px;
+    height: 100px;
+}
+
 #ex {
     position: absolute;
     bottom: 0px;
