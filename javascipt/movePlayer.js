@@ -32,7 +32,7 @@ function mouseUp() {
 }
 
 // move the character if needed
-setInterval(movePlayer, 500); // 100
+setInterval(movePlayer, 100); // 100
 function movePlayer() {
     if (moving == true) {
         playerPosition[0] = playerPosition[0] + xAmount;
