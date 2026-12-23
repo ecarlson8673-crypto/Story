@@ -22,8 +22,8 @@ function mouseUp() {
     // find amount to move in x and y durections
     let angle = Math.atan2(yAmount, xAmount);
 
-    xAmount = Math.cos(angle) * 15;
-    yAmount = Math.sin(angle) * 15;
+    xAmount = Math.cos(angle) * 12;
+    yAmount = Math.sin(angle) * 12;
 
     // character is now moving
     moving = true;
@@ -83,13 +83,13 @@ function checkHit() {
 
     // check if player hit left
     if (playerPosition[0] < offset[0] + (character.width / 2)) {
-        positionPlayer(offset[0] + (character.width / 2), playerPosition[1] - yAmount);
+        positionPlayer(offset[0] + (character.width / 2), playerPosition[1] + yAmount);
         return false;
     }
 
     // check if player hit right
     if (playerPosition[0] > offset[0] + width - (character.width / 2)) {
-        positionPlayer(offset[0] + width - (character.width / 2), playerPosition[1] - yAmount);
+        positionPlayer(offset[0] + width - (character.width / 2), playerPosition[1] + yAmount);
         return false;
     }
 
