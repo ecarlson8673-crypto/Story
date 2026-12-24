@@ -1,8 +1,8 @@
 // check if mouse moves
 document.addEventListener("mousemove", mouseMove);
 function mouseMove(event) {
-    mouse[0] = event.clientX;
-    mouse[1] = event.clientY;
+    mouse[0] = event.clientX + ((window.innerWidth - width) / 2);
+    mouse[1] = event.clientY + ((window.innerHeight - height) / 2);
 }
 
 // amount the character is moving by
