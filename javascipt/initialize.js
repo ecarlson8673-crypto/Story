@@ -14,12 +14,12 @@
     character.style.left = `${0}px`;
     character.style.top = `${height - characterHeight}px`;
 
-    playerPosition[0] = ((screenX - width) / 2) + 23;
-    playerPosition[1] = ((screenY - height) / 2) + height - characterHeight + 23;
+    playerPosition[0] = 23;
+    playerPosition[1] = height - characterHeight + 23;
 
     let face = document.getElementById(currentFace);
-    let faceLeft = character.getBoundingClientRect().left + 11;
-    let faceTop = character.getBoundingClientRect().top - 3;
+    let faceLeft = character.getBoundingClientRect().left + 11 + ((screenX - width) / 2);
+    let faceTop = character.getBoundingClientRect().top - 3 + ((screenY - height) / 2);
     face.style.display = "";
     face.style.left = `${faceLeft}px`;
     face.style.top = `${faceTop}px`;
