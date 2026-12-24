@@ -54,6 +54,9 @@ function movePlayer() {
 
         // check if player has hit a wall
         moving = checkHit();
+
+        // check if player has hit an obstacle
+        moving = hitObstacle();
     }
 }
 
@@ -86,7 +89,7 @@ function checkHit() {
 
     // check if player hit bottom
     if (playerPosition[1] > height - (character.height / 2)) {
-        positionPlayer(playerPosition[0] - xAmount - gravity[0], height - (character.height / 2) + gravity[1]);
+        positionPlayer(playerPosition[0] - xAmount - gravity[0], height - (character.height / 2));
         return false;
     }
 
@@ -104,4 +107,41 @@ function checkHit() {
 
     // else still go
     return true;
+}
+
+// function to check if player hit an obstacle
+function hitObstacle() {
+    let character = document.getElementById("playerOuter").getBoundingClientRect();
+
+    if (room == 0) {
+        for (let i = 0; i < obstacleNumber[room]; i++) {
+            let obstacle = document.getElementById(`obstacle${room}${i}`).getBoundingClientRect();
+
+            // check if player hit top
+            if (playerPosition[1] < obstacle.offsetTop - (character.height / 2)) {
+                positionPlayer(playerPosition[0] - xAmount - gravity[0], character.height / 2);
+                return false;
+            }
+
+            // check if player hit bottom
+            if (playerPosition[1] > obstacle.offsetTop + obstacle.height - (character.height / 2)) {
+                positionPlayer(playerPosition[0] - xAmount - gravity[0], height - (character.height / 2) + gravity[1]);
+                return false;
+            }
+
+            // check if player hit left
+            if (playerPosition[0] < character.width / 2) {
+                positionPlayer(character.width / 2, playerPosition[1] - yAmount - gravity[1]);
+                return false;
+            }
+
+            // check if player hit right
+            if (playerPosition[0] > width - (character.width / 2)) {
+                positionPlayer(width - (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
+                return false;
+            }
+        }
+
+        return true;
+    }
 }

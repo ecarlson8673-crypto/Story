@@ -62,9 +62,9 @@ body {
 
 /* room 0 */
 #obsticle00 {
-    left: 50px;
-    top: -10px;
-    width: 100px;
+    left: 100px;
+    top: 150px;
+    width: 200px;
     height: 100px;
 }
 
