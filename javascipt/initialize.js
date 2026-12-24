@@ -18,7 +18,7 @@
 
     let face = document.getElementById(currentFace);
     let faceLeft = 11;
-    let faceTop = (height - characterHeight);
+    let faceTop = (height - characterHeight) - 3;
     face.style.display = "";
     face.style.left = `${faceLeft}px`;
     face.style.top = `${faceTop}px`;
