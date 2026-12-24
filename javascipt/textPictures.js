@@ -40,13 +40,13 @@ document.getElementById("face6").innerHTML =
 ----
 </pre>`;
 
-document.getElementById("thinSpike").innerHTML = 
+const thinSpike = 
 `<pre>
  /\\
 //\\\\
 </pre>`;
 
-document.getElementById("wideSpike").innerHTML =
+const wideSpike =
 `<pre>
 \\
 \\\\
@@ -54,7 +54,7 @@ document.getElementById("wideSpike").innerHTML =
 /
 </pre>`;
 
-document.getElementById("straightTorch").innerHTML =
+const straightTorch =
 `<pre>
 woi
 sjd
@@ -64,7 +64,7 @@ sjd
 |||
 </pre>`;
 
-document.getElementById("leftTorch").innerHTML =
+const leftTorch =
 `<pre>
 lkj
  ox\\
@@ -74,7 +74,7 @@ lkj
      \\
 </pre>`;
 
-document.getElementById("rightTorch").innerHTML =
+const rightTorch =
 `<pre>
    rsl
   /lk
