@@ -52,7 +52,7 @@ body {
     border-color: rgb(0, 0, 0);
 }
 
-.obsticle {
+.obstacle {
     position: absolute;
     background-color: rgb(170, 170, 180);
     border-style: solid;
@@ -61,7 +61,7 @@ body {
 }
 
 /* room 0 */
-#obsticle00 {
+#obstacle00 {
     left: 100px;
     top: 150px;
     width: 200px;
