@@ -86,7 +86,7 @@ function checkHit() {
 
     // check if player hit bottom
     if (playerPosition[1] > height - (character.height / 2)) {
-        positionPlayer(playerPosition[0] - xAmount - gravity[0], height - (character.height / 2));
+        positionPlayer(playerPosition[0] - xAmount - gravity[0], height - (character.height / 2) + gravity[1]);
         return false;
     }
 
