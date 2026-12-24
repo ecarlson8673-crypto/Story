@@ -24,18 +24,18 @@ body {
 #doorOne {
     transform-origin: center;
     transform: rotate(90deg);
-    left: calc(50% - 475px);
-    top: calc(50% - 5px);
+    left: -80px;
+    top: 195px;
 }
 #doorTwo {
-    left: calc(50% - 75px);
-    top: calc(50% - 205px);
+    left: 325px;
+    top: -5px;
 }
 #doorThree {
     transform-origin: center;
     transform: rotate(90deg);
-    left: calc(50% + 325px);
-    top: calc(50% - 5px);
+    left: 875px;
+    top: 195px;
 }
 #doorFour {
     left: calc(50% - 75px);
