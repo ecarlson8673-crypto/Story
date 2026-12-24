@@ -1,8 +1,8 @@
 // check if mouse moves
 document.addEventListener("mousemove", mouseMove);
 function mouseMove(event) {
-    mouse[0] = event.clientX + ((window.innerWidth - width) / 2);
-    mouse[1] = event.clientY + ((window.innerHeight - height) / 2);
+    mouse[0] = event.clientX;
+    mouse[1] = event.clientY;
 }
 
 // amount the character is moving by
@@ -21,8 +21,8 @@ function mouseUp() {
     }
 
     // find difference between mouse and player
-    xAmount = mouse[0] - playerPosition[0];
-    yAmount = mouse[1] - playerPosition[1];
+    xAmount = mouse[0] + ((window.innerWidth - width) / 2) - playerPosition[0];
+    yAmount = mouse[1] + ((window.innerHeight - height) / 2) - playerPosition[1];
 
     // find amount to move in x and y durections
     let angle = Math.atan2(yAmount, xAmount);

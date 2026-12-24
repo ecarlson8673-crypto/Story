@@ -14,8 +14,8 @@
     character.style.left = `${0}px`;
     character.style.top = `${height - characterHeight}px`;
 
-    playerPosition[0] = 23;
-    playerPosition[1] = height - characterHeight + 23;
+    playerPosition[0] = ((screenX - width) / 2) + 23;
+    playerPosition[1] = ((screenY - height) / 2) + height - characterHeight + 23;
 
     let face = document.getElementById(currentFace);
     let faceLeft = character.getBoundingClientRect().left + 11;
