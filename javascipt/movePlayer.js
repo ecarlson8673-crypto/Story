@@ -111,11 +111,11 @@ function checkHit() {
 
 // function to check if player hit an obstacle
 function hitObstacle() {
-    document.getElementById("ex").innerHTML = "got here";
-
     let character = document.getElementById("playerOuter").getBoundingClientRect();
-
+    
     for (let i = 0; i < obstacleNumber[room]; i++) {
+        document.getElementById("ex").innerHTML = "got here";
+    
         let obstaclePosition = document.getElementById(`obstacle${room}${i}`);
         let obstacle = document.getElementById(`obstacle${room}${i}`).getBoundingClientRect();
 
