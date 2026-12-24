@@ -111,6 +111,8 @@ function checkHit() {
 
 // function to check if player hit an obstacle
 function hitObstacle() {
+    document.getElementById("ex").innerHTML = "got here";
+
     let character = document.getElementById("playerOuter").getBoundingClientRect();
 
     for (let i = 0; i < obstacleNumber[room]; i++) {
@@ -141,6 +143,7 @@ function hitObstacle() {
             return false;
         }
 
-        return true;
     }
+
+    return true;
 }
