@@ -131,14 +131,14 @@ function hitObstacle() {
             }
 
             // check if player hit left
-            if (playerPosition[0] < character.width / 2) {
-                positionPlayer(character.width / 2, playerPosition[1] - yAmount - gravity[1]);
+            if (playerPosition[0] < obstaclePosition.offsetLeft - (character.width / 2)) {
+                positionPlayer(obstaclePosition.offsetLeft - (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
                 return false;
             }
 
             // check if player hit right
-            if (playerPosition[0] > width - (character.width / 2)) {
-                positionPlayer(width - (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
+            if (playerPosition[0] > obstaclePosition.offsetLeft + width - (character.width / 2)) {
+                positionPlayer(obstaclePosition.offsetLeft + width - (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
                 return false;
             }
         }
