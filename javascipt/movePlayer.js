@@ -115,17 +115,18 @@ function hitObstacle() {
 
     if (room == 0) {
         for (let i = 0; i < obstacleNumber[room]; i++) {
+            let obstaclePosition = document.getElementById(`obstacle${room}${i}`);
             let obstacle = document.getElementById(`obstacle${room}${i}`).getBoundingClientRect();
 
             // check if player hit top
-            if (playerPosition[1] < obstacle.offsetTop - (character.height / 2)) {
-                positionPlayer(playerPosition[0] - xAmount - gravity[0], character.height / 2);
+            if (playerPosition[1] < obstaclePosition.offsetTop - (character.height / 2)) {
+                positionPlayer(playerPosition[0] - xAmount - gravity[0], obstaclePosition.offsetTop - (character.height / 2));
                 return false;
             }
 
             // check if player hit bottom
-            if (playerPosition[1] > obstacle.offsetTop + obstacle.height - (character.height / 2)) {
-                positionPlayer(playerPosition[0] - xAmount - gravity[0], height - (character.height / 2) + gravity[1]);
+            if (playerPosition[1] > obstaclePosition.offsetTop + obstacle.height - (character.height / 2)) {
+                positionPlayer(playerPosition[0] - xAmount - gravity[0], obstaclePosition.offsetTop + obstacle.height - (character.height / 2));
                 return false;
             }
 
