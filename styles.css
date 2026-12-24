@@ -34,7 +34,7 @@ body {
 #doorThree {
     transform-origin: center;
     transform: rotate(90deg);
-    left: 875px;
+    left: 725px;
     top: 195px;
 }
 #doorFour {
