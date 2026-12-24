@@ -113,34 +113,32 @@ function checkHit() {
 function hitObstacle() {
     let character = document.getElementById("playerOuter").getBoundingClientRect();
 
-    if (room == 0) {
-        for (let i = 0; i < obstacleNumber[room]; i++) {
-            let obstaclePosition = document.getElementById(`obstacle${room}${i}`);
-            let obstacle = document.getElementById(`obstacle${room}${i}`).getBoundingClientRect();
+    for (let i = 0; i < obstacleNumber[room]; i++) {
+        let obstaclePosition = document.getElementById(`obstacle${room}${i}`);
+        let obstacle = document.getElementById(`obstacle${room}${i}`).getBoundingClientRect();
 
-            // check if player hit top
-            if (playerPosition[1] < obstaclePosition.offsetTop - (character.height / 2)) {
-                positionPlayer(playerPosition[0] - xAmount - gravity[0], obstaclePosition.offsetTop - (character.height / 2));
-                return false;
-            }
+        // check if player hit top
+        if (playerPosition[1] < obstaclePosition.offsetTop - (character.height / 2)) {
+            positionPlayer(playerPosition[0] - xAmount - gravity[0], obstaclePosition.offsetTop - (character.height / 2));
+            return false;
+        }
 
-            // check if player hit bottom
-            if (playerPosition[1] > obstaclePosition.offsetTop + obstacle.height - (character.height / 2)) {
-                positionPlayer(playerPosition[0] - xAmount - gravity[0], obstaclePosition.offsetTop + obstacle.height - (character.height / 2));
-                return false;
-            }
+        // check if player hit bottom
+        if (playerPosition[1] > obstaclePosition.offsetTop + obstacle.height - (character.height / 2)) {
+            positionPlayer(playerPosition[0] - xAmount - gravity[0], obstaclePosition.offsetTop + obstacle.height - (character.height / 2));
+            return false;
+        }
 
-            // check if player hit left
-            if (playerPosition[0] < obstaclePosition.offsetLeft - (character.width / 2)) {
-                positionPlayer(obstaclePosition.offsetLeft - (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
-                return false;
-            }
+        // check if player hit left
+        if (playerPosition[0] < obstaclePosition.offsetLeft - (character.width / 2)) {
+            positionPlayer(obstaclePosition.offsetLeft - (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
+            return false;
+        }
 
-            // check if player hit right
-            if (playerPosition[0] > obstaclePosition.offsetLeft + width - (character.width / 2)) {
-                positionPlayer(obstaclePosition.offsetLeft + width - (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
-                return false;
-            }
+        // check if player hit right
+        if (playerPosition[0] > obstaclePosition.offsetLeft + width - (character.width / 2)) {
+            positionPlayer(obstaclePosition.offsetLeft + width - (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
+            return false;
         }
 
         return true;
