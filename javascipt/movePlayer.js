@@ -145,7 +145,7 @@ function hitObstacle() {
         }
 
         // top right hit corner
-        if (character.top < obstacle.top && character.left > obstacle.left + obstacle.width) {
+        if (character.top < obstacle.top && character.left + character.width > obstacle.left + obstacle.width) {
             document.getElementById("ex").innerHTML = "top right";
 
             // check if player hit top
@@ -159,7 +159,7 @@ function hitObstacle() {
         }
 
         // bottom right hit corner
-        if (character.top > obstacle.top + obstacle.height && character.left > obstacle.left + obstacle.width) {
+        if (character.top + character.height > obstacle.top + obstacle.height && character.left + character.width > obstacle.left + obstacle.width) {
             document.getElementById("ex").innerHTML = "bottom right";
 
             // check if player hit bottom
@@ -173,7 +173,7 @@ function hitObstacle() {
         }
 
         // bottom left hit corner
-        if (character.top > obstacle.top + obstacle.height && character.left < obstacle.left) {
+        if (character.top + character.width > obstacle.top + obstacle.height && character.left < obstacle.left) {
             document.getElementById("ex").innerHTML = "bottom left";
 
             // check if player hit bottom
