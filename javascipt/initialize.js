@@ -22,4 +22,17 @@
     face.style.display = "";
     face.style.left = `${faceLeft}px`;
     face.style.top = `${faceTop}px`;
+
+    // add spikes to spike containers
+    // room 0
+    for (let i = 0; i < thinSpikeNumber.length; i++) {
+        for (let j = 0; j < thinSpikeNumber[i]; j++) {
+
+        }
+    }
+    for (let i = 0; i < wideSpikeNumber.length; i++) {
+        for (let j = 0; j < wideSpikeNumber[i]; j++) {
+
+        }
+    }
 }

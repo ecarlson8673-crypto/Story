@@ -133,26 +133,26 @@ function hitObstacle() {
         }
 
         // check if player hit top
-        if (playerPosition[1] < obstaclePosition.offsetTop - (character.height / 20)) {
-            positionPlayer(playerPosition[0] - xAmount - gravity[0], obstaclePosition.offsetTop - (character.height / 20));
+        if (playerPosition[1] < obstaclePosition.offsetTop - 20) {
+            positionPlayer(playerPosition[0] - xAmount - gravity[0], obstaclePosition.offsetTop - (character.height / 2));
             return false;
         }
 
         // check if player hit bottom
-        if (playerPosition[1] > obstaclePosition.offsetTop + obstacle.height + (character.height / 20)) {
-            positionPlayer(playerPosition[0] - xAmount - gravity[0], obstaclePosition.offsetTop + obstacle.height + (character.height / 20));
+        if (playerPosition[1] > obstaclePosition.offsetTop + obstacle.height + 20) {
+            positionPlayer(playerPosition[0] - xAmount - gravity[0], obstaclePosition.offsetTop + obstacle.height + (character.height / 2));
             return false;
         }
 
         // check if player hit left
-        if (playerPosition[0] < obstaclePosition.offsetLeft - (character.width / 20)) {
-            positionPlayer(obstaclePosition.offsetLeft - (character.width / 20), playerPosition[1] - yAmount - gravity[1]);
+        if (playerPosition[0] < obstaclePosition.offsetLeft - 20) {
+            positionPlayer(obstaclePosition.offsetLeft - (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
             return false;
         }
 
         // check if player hit right
-        if (playerPosition[0] > obstaclePosition.offsetLeft + width + (character.width / 20)) {
-            positionPlayer(obstaclePosition.offsetLeft + width + (character.width / 20), playerPosition[1] - yAmount - gravity[1]);
+        if (playerPosition[0] > obstaclePosition.offsetLeft + width + 20) {
+            positionPlayer(obstaclePosition.offsetLeft + width + (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
             return false;
         }
 
