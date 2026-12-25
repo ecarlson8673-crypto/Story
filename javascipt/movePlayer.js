@@ -121,11 +121,11 @@ function hitObstacle() {
 
         // if character is touching obstacle then check which side else continue to next obstacle
         if (character.top + character.height < obstacle.top || character.top > obstacle.top + obstacle.height || character.left + character.width < obstacle.left || character.left > obstacle.left + obstacle.width) {
-            //document.getElementById("ex").innerHTML = "not hitting obstacle";
+            document.getElementById("ex").innerHTML = "continue";
             continue;
-        }/* else {
-            document.getElementById("ex").innerHTML = "hitting obstacle";
-        }*/
+        } else {
+            document.getElementById("ex").innerHTML = "";
+        }
 
         // check if player hit top
         if (playerPosition[1] < obstaclePosition.offsetTop - (character.height / 2)) {
