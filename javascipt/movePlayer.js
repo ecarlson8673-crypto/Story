@@ -193,7 +193,7 @@ function hitObstacle() {
         }
 
         if (hit == "right") {
-            positionPlayer(obstaclePosition.offsetLeft + width + (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
+            positionPlayer(obstaclePosition.offsetLeft + obstacle.width + (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
             return false;
         }
 
@@ -226,8 +226,8 @@ function hitObstacle() {
         }
 
         // check if player hit right
-        if (playerPosition[0] > obstaclePosition.offsetLeft + width) {
-            positionPlayer(obstaclePosition.offsetLeft + width + (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
+        if (playerPosition[0] > obstaclePosition.offsetLeft + obstacle.width) {
+            positionPlayer(obstaclePosition.offsetLeft + obstacle.width + (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
             return false;
         }
 
