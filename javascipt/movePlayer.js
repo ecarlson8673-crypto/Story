@@ -132,8 +132,6 @@ function hitObstacle() {
 
         // top left hit corner
         if (character.top < obstacle.top && character.left < obstacle.left) {
-            document.getElementById("ex").innerHTML = "top left";
-
             // check if player hit top
             if (character.left + character.width - obstacle.left > character.top + character.height - obstacle.top) {
                 hit = "top";
@@ -146,8 +144,6 @@ function hitObstacle() {
 
         // top right hit corner
         if (character.top < obstacle.top && character.left + character.width > obstacle.left + obstacle.width) {
-            document.getElementById("ex").innerHTML = "top right";
-
             // check if player hit top
             if (obstacle.left + obstacle.width - character.left > character.top + character.height - obstacle.top) {
                 hit = "top";
@@ -160,28 +156,24 @@ function hitObstacle() {
 
         // bottom right hit corner
         if (character.top + character.height > obstacle.top + obstacle.height && character.left + character.width > obstacle.left + obstacle.width) {
-            document.getElementById("ex").innerHTML = "bottom right";
-
             // check if player hit bottom
             if (obstacle.left + obstacle.width - character.left > obstacle.top + obstacle.height - character.top) {
                 hit = "bottom";
             }
             // check if player hit right
-            if (obstacle.left + obstacle.width - character.left > obstacle.top + obstacle.height - character.top) {
+            if (obstacle.left + obstacle.width - character.left < obstacle.top + obstacle.height - character.top) {
                 hit = "right";
             }
         }
 
         // bottom left hit corner
         if (character.top + character.width > obstacle.top + obstacle.height && character.left < obstacle.left) {
-            document.getElementById("ex").innerHTML = "bottom left";
-
             // check if player hit bottom
             if (character.left + character.width - obstacle.left > obstacle.top + obstacle.height - character.top) {
                 hit = "bottom";
             }
             // check if player hit left
-            if (character.left + character.width - obstacle.left > obstacle.top + obstacle.height - character.top) {
+            if (character.left + character.width - obstacle.left < obstacle.top + obstacle.height - character.top) {
                 hit = "left";
             }
         }
