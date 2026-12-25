@@ -118,7 +118,7 @@ function hitObstacle() {
         let obstacle = document.getElementById(`obstacle${room}${i}`).getBoundingClientRect();
 
         // if character is touching obstacle then check which side else continue to next obstacle
-        if (!(character.top + character.height < obstaclePosition.top || character.top > obstaclePosition.top + obstacle.height || character.left + character.width < obstaclePosition.left || character.left > obstaclePosition.left + obstacle.width)) {
+        if (!(character.top + character.height < obstacle.top || character.top > obstacle.top + obstacle.height || character.left + character.width < obstacle.left || character.left > obstacle.left + obstacle.width)) {
             document.getElementById("ex").innerHTML = "hit obstacle";
             continue;
         } else {
