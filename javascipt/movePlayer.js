@@ -133,25 +133,25 @@ function hitObstacle() {
         }
 
         // check if player hit top
-        if (playerPosition[1] < obstaclePosition.offsetTop - 30) {
+        if (playerPosition[1] < obstaclePosition.offsetTop) {
             positionPlayer(playerPosition[0] - xAmount - gravity[0], obstaclePosition.offsetTop - (character.height / 2));
             return false;
         }
 
         // check if player hit bottom
-        if (playerPosition[1] > obstaclePosition.offsetTop + obstacle.height + 30) {
+        if (playerPosition[1] > obstaclePosition.offsetTop + obstacle.height) {
             positionPlayer(playerPosition[0] - xAmount - gravity[0], obstaclePosition.offsetTop + obstacle.height + (character.height / 2));
             return false;
         }
 
         // check if player hit left
-        if (playerPosition[0] < obstaclePosition.offsetLeft - 30) {
+        if (playerPosition[0] < obstaclePosition.offsetLeft) {
             positionPlayer(obstaclePosition.offsetLeft - (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
             return false;
         }
 
         // check if player hit right
-        if (playerPosition[0] > obstaclePosition.offsetLeft + width + 30) {
+        if (playerPosition[0] > obstaclePosition.offsetLeft + width) {
             positionPlayer(obstaclePosition.offsetLeft + width + (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
             return false;
         }
