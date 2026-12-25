@@ -56,7 +56,7 @@ function movePlayer() {
         moving = checkHit();
 
         // check if player has hit an obstacle
-        moving = hitObstacle();
+        //moving = hitObstacle();
     }
 }
 
