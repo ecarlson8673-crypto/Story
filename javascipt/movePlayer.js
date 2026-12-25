@@ -57,8 +57,6 @@ function movePlayer() {
 
         // check if player has hit an obstacle
         moving = hitObstacle();
-
-        document.getElementById("ex").innerHTML = playerPosition;
     }
 }
 
@@ -121,11 +119,11 @@ function hitObstacle() {
 
         // if character is touching obstacle then check which side else continue to next obstacle
         if (character.top + character.height < obstacle.top || character.top > obstacle.top + obstacle.height || character.left + character.width < obstacle.left || character.left > obstacle.left + obstacle.width) {
-            document.getElementById("ex").innerHTML = "not hitting obstacle";
+            //document.getElementById("ex").innerHTML = "not hitting obstacle";
             continue;
-        } else {
+        }/* else {
             document.getElementById("ex").innerHTML = "hitting obstacle";
-        }
+        }*/
 
         // check if player hit top
         if (playerPosition[1] < obstaclePosition.offsetTop - (character.height / 2)) {
