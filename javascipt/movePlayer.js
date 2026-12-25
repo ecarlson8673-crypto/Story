@@ -112,14 +112,13 @@ function checkHit() {
 // function to check if player hit an obstacle
 function hitObstacle() {
     let character = document.getElementById("playerOuter").getBoundingClientRect();
-    let characterSize = document.getElementById("playerOuter");
     
     for (let i = 0; i < obstacleNumber[room]; i++) {    
         let obstaclePosition = document.getElementById(`obstacle${room}${i}`);
         let obstacle = document.getElementById(`obstacle${room}${i}`).getBoundingClientRect();
 
         // if character is touching obstacle then check which side else continue to next obstacle
-        if (!(character.top + characterSize.height < obstaclePosition.top || character.top > obstaclePosition.top + obstacle.height || character.left + characterSize.width < obstaclePosition.left || character.left > obstaclePosition.left + obstacle.width)) {
+        if (!(character.top + character.height < obstaclePosition.top || character.top > obstaclePosition.top + obstacle.height || character.left + character.width < obstaclePosition.left || character.left > obstaclePosition.left + obstacle.width)) {
             document.getElementById("ex").innerHTML = "hit obstacle";
             continue;
         } else {
