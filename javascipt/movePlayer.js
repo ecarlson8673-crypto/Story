@@ -53,12 +53,12 @@ function movePlayer() {
         positionPlayer(playerPosition[0], playerPosition[1]);
 
         // check if player has hit a wall
-        moving = checkHit();
+        moving = checkHit() || hitObstacle();
 
         // check if player has hit an obstacle
-        if (moving == true) {
+        /*if (moving == true) {
             moving = hitObstacle();
-        }
+        }*/
     }
 }
 
