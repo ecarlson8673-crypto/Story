@@ -132,6 +132,78 @@ function hitObstacle() {
             document.getElementById("ex").innerHTML = "";
         }
 
+        // check if player hit corner of obstacle
+        let hit = "none";
+
+        // top left hit corner
+        if (character.top < obstacle.top && character.left < obstacle.left) {
+            // check if player hit top
+            if (character.left + character.width - obstacle.left > character.top + character.height - obstacle.top) {
+                hit = "top";
+            }
+            // check if player hit left
+            if (character.left + character.width - obstacle.left < character.top + character.height - obstacle.top) {
+                hit = "left";
+            }
+        }
+
+        // top right hit corner
+        if (character.top < obstacle.top && character.left > obstacle.left + obstacle.width) {
+            // check if player hit top
+            if (character.left - (obstacle.left + obstacle.width) > character.top + character.height - obstacle.top) {
+                hit = "top";
+            }
+            // check if player hit right
+            if (character.left - (obstacle.left + obstacle.width) < character.top + character.height - obstacle.top) {
+                hit = "right";
+            }
+        }
+
+        // bottom right hit corner
+        if (character.top < obstacle.top + obstacle.height && character.left > obstacle.left + obstacle.width) {
+            // check if player hit bottom
+            if (character.left - (obstacle.left + obstacle.width) > character.top - (obstacle.top + obstacle.height)) {
+                hit = "bottom";
+            }
+            // check if player hit right
+            if (character.left - (obstacle.left + obstacle.width) < character.top - (obstacle.top + obstacle.height)) {
+                hit = "right";
+            }
+        }
+
+        // bottom left hit corner
+        if (character.top < obstacle.top + obstacle.height && character.left > obstacle.left) {
+            // check if player hit bottom
+            if (character.left + character.width - obstacle.left > character.top - (obstacle.top + obstacle.height)) {
+                hit = "bottom";
+            }
+            // check if player hit left
+            if (character.left + character.width - obstacle.left < character.top - (obstacle.top + obstacle.height)) {
+                hit = "left";
+            }
+        }
+
+        // change position of player if it hit corner
+        if (hit == "top") {
+            positionPlayer(playerPosition[0] - xAmount - gravity[0], obstaclePosition.offsetTop - (character.height / 2));
+            return false;
+        }
+
+        if (hit == "right") {
+            positionPlayer(obstaclePosition.offsetLeft + width + (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
+            return false;
+        }
+
+        if (hit == "bottom") {
+            positionPlayer(playerPosition[0] - xAmount - gravity[0], obstaclePosition.offsetTop + obstacle.height + (character.height / 2));
+            return false;
+        }
+
+        if (hit == "left") {
+            positionPlayer(obstaclePosition.offsetLeft - (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
+            return false;
+        }
+
         // check if player hit top
         if (playerPosition[1] < obstaclePosition.offsetTop) {
             positionPlayer(playerPosition[0] - xAmount - gravity[0], obstaclePosition.offsetTop - (character.height / 2));
