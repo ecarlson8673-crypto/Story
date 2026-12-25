@@ -168,4 +168,6 @@ function hitSpike() {
     for (let i = 0; i < spikeNumber[room]; i++) {
         
     }
+
+    return true;
 }
