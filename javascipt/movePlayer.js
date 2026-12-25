@@ -36,8 +36,6 @@ function mouseUp(event) {
 
     // character is now moving
     moving = true;
-
-    document.getElementById("ex").innerHTML = xAmount + " y: " + yAmount;
 }
 
 // move the character if needed
@@ -126,10 +124,7 @@ function hitObstacle() {
 
         // if character is touching obstacle then check which side else continue to next obstacle
         if (character.top + character.height < obstacle.top || character.top > obstacle.top + obstacle.height || character.left + character.width < obstacle.left || character.left > obstacle.left + obstacle.width) {
-            document.getElementById("ex").innerHTML = "continue";
             continue;
-        } else {
-            document.getElementById("ex").innerHTML = "";
         }
 
         // check if player hit corner of obstacle
@@ -137,6 +132,8 @@ function hitObstacle() {
 
         // top left hit corner
         if (character.top < obstacle.top && character.left < obstacle.left) {
+            document.getElementBYId("ex").innerHTML = "top left";
+
             // check if player hit top
             if (character.left + character.width - obstacle.left > character.top + character.height - obstacle.top) {
                 hit = "top";
@@ -149,6 +146,8 @@ function hitObstacle() {
 
         // top right hit corner
         if (character.top < obstacle.top && character.left > obstacle.left + obstacle.width) {
+            document.getElementBYId("ex").innerHTML = "top right";
+
             // check if player hit top
             if (character.left - (obstacle.left + obstacle.width) > character.top + character.height - obstacle.top) {
                 hit = "top";
@@ -161,6 +160,8 @@ function hitObstacle() {
 
         // bottom right hit corner
         if (character.top < obstacle.top + obstacle.height && character.left > obstacle.left + obstacle.width) {
+            document.getElementBYId("ex").innerHTML = "bottom right";
+
             // check if player hit bottom
             if (character.left - (obstacle.left + obstacle.width) > character.top - (obstacle.top + obstacle.height)) {
                 hit = "bottom";
@@ -173,6 +174,8 @@ function hitObstacle() {
 
         // bottom left hit corner
         if (character.top < obstacle.top + obstacle.height && character.left > obstacle.left) {
+            document.getElementBYId("ex").innerHTML = "bottom left";
+
             // check if player hit bottom
             if (character.left + character.width - obstacle.left > character.top - (obstacle.top + obstacle.height)) {
                 hit = "bottom";
