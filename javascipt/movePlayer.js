@@ -149,11 +149,11 @@ function hitObstacle() {
             document.getElementById("ex").innerHTML = "top right";
 
             // check if player hit top
-            if (character.left - (obstacle.left + obstacle.width) > character.top + character.height - obstacle.top) {
+            if (obstacle.left + obstacle.width - character.left > character.top + character.height - obstacle.top) {
                 hit = "top";
             }
             // check if player hit right
-            if (character.left - (obstacle.left + obstacle.width) < character.top + character.height - obstacle.top) {
+            if (obstacle.left + obstacle.width - character.left < character.top + character.height - obstacle.top) {
                 hit = "right";
             }
         }
@@ -163,11 +163,11 @@ function hitObstacle() {
             document.getElementById("ex").innerHTML = "bottom right";
 
             // check if player hit bottom
-            if (character.left - (obstacle.left + obstacle.width) > character.top - (obstacle.top + obstacle.height)) {
+            if (obstacle.left + obstacle.width - character.left > obstacle.top + obstacle.height - character.top) {
                 hit = "bottom";
             }
             // check if player hit right
-            if (character.left - (obstacle.left + obstacle.width) < character.top - (obstacle.top + obstacle.height)) {
+            if (obstacle.left + obstacle.width - character.left > obstacle.top + obstacle.height - character.top) {
                 hit = "right";
             }
         }
@@ -177,11 +177,11 @@ function hitObstacle() {
             document.getElementById("ex").innerHTML = "bottom left";
 
             // check if player hit bottom
-            if (character.left + character.width - obstacle.left > character.top - (obstacle.top + obstacle.height)) {
+            if (character.left + character.width - obstacle.left > obstacle.top + obstacle.height - character.top) {
                 hit = "bottom";
             }
             // check if player hit left
-            if (character.left + character.width - obstacle.left < character.top - (obstacle.top + obstacle.height)) {
+            if (character.left + character.width - obstacle.left > obstacle.top + obstacle.height - character.top) {
                 hit = "left";
             }
         }
