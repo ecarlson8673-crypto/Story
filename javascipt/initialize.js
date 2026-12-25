@@ -24,15 +24,26 @@
     face.style.top = `${faceTop}px`;
 
     // add spikes to spike containers
-    // room 0
     for (let i = 0; i < thinSpikeNumber.length; i++) {
-        for (let j = 0; j < thinSpikeNumber[i]; j++) {
+        let container = document.getElementById(`thinSpikeContainer${i}`);
 
+        for (let j = 0; j < thinSpikeNumber[i]; j++) {
+            let div = document.createElement("div");
+            div.classList.add("text");
+            div.id = `thinSpike${i}${j}`;
+            div.innerHTML = thinSpike;
+            container.appendChild(div);
         }
     }
     for (let i = 0; i < wideSpikeNumber.length; i++) {
-        for (let j = 0; j < wideSpikeNumber[i]; j++) {
+        let container = document.getElementById(`wideSpikeContainer${i}`);
 
+        for (let j = 0; j < wideSpikeNumber[i]; j++) {
+            let div = document.createElement("div");
+            div.classList.add("text");
+            div.id = `wideSpike${i}${j}`;
+            div.innerHTML = wideSpike;
+            container.appendChild(div);
         }
     }
 }
