@@ -61,7 +61,9 @@ function movePlayer() {
         }
 
         // check if player has hit spike
-        
+        if (moving == true) {
+            moving = hitSpike();
+        }
     }
 }
 
@@ -132,33 +134,38 @@ function hitObstacle() {
 
         // check if player hit top
         if (playerPosition[1] < obstaclePosition.offsetTop - (character.height / 20)) {
-            document.getElementById("ex").innerHTML = (playerPosition[0] - xAmount - gravity[0]) + "<br>" + (obstaclePosition.offsetTop - (character.height / 20));
-            positionPlayer(playerPosition[0] - xAmount - gravity[0], obstaclePosition.offsetTop - (character.height / 2));
+            positionPlayer(playerPosition[0] - xAmount - gravity[0], obstaclePosition.offsetTop - (character.height / 20));
             return false;
         }
 
         // check if player hit bottom
         if (playerPosition[1] > obstaclePosition.offsetTop + obstacle.height + (character.height / 20)) {
-            document.getElementById("ex").innerHTML = (playerPosition[0] - xAmount - gravity[0]) + "<br>" + (obstaclePosition.offsetTop + obstacle.height + (character.height / 20));
-            positionPlayer(playerPosition[0] - xAmount - gravity[0], obstaclePosition.offsetTop + obstacle.height + (character.height / 2));
+            positionPlayer(playerPosition[0] - xAmount - gravity[0], obstaclePosition.offsetTop + obstacle.height + (character.height / 20));
             return false;
         }
 
         // check if player hit left
         if (playerPosition[0] < obstaclePosition.offsetLeft - (character.width / 20)) {
-            document.getElementById("ex").innerHTML = (obstaclePosition.offsetLeft - (character.width / 20)) + "<br>" + (playerPosition[1] - yAmount - gravity[1]);
-            positionPlayer(obstaclePosition.offsetLeft - (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
+            positionPlayer(obstaclePosition.offsetLeft - (character.width / 20), playerPosition[1] - yAmount - gravity[1]);
             return false;
         }
 
         // check if player hit right
         if (playerPosition[0] > obstaclePosition.offsetLeft + width + (character.width / 20)) {
-            document.getElementById("ex").innerHTML = (obstaclePosition.offsetLeft + width + (character.width / 20)) + "<br>" + (playerPosition[1] - yAmount - gravity[1]);
-            positionPlayer(obstaclePosition.offsetLeft + width + (character.width / 2), playerPosition[1] - yAmount - gravity[1]);
+            positionPlayer(obstaclePosition.offsetLeft + width + (character.width / 20), playerPosition[1] - yAmount - gravity[1]);
             return false;
         }
 
     }
 
     return true;
+}
+
+// function to check if character hit a spike
+function hitSpike() {
+    let character = document.getElementById("playerOuter").getBoundingClientRect();
+
+    for (let i = 0; i < spikeNumber[room]; i++) {
+        
+    }
 }
