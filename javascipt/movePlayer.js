@@ -122,8 +122,10 @@ function hitObstacle() {
             document.getElementById("ex").innerHTML = "not hitting obstacle";
             continue;
         } else {
-            document.getElementById("ex").innerHTML = "hit obstacle";
+            document.getElementById("ex").innerHTML = "hitting obstacle";
         }
+
+        document.getElementById("ex").innerHTML = obstaclePosition.offsetTop;
 
         // check if player hit top
         if (playerPosition[1] < obstaclePosition.offsetTop - (character.height / 2)) {
