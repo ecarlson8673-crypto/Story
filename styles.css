@@ -12,6 +12,7 @@ body {
 
 .text {
     position: absolute;
+    transform-origin: center;
     font-size: 10px;
 }
 

@@ -24,21 +24,24 @@
     face.style.top = `${faceTop}px`;
 
     // add spikes to spike containers
-    for (let i = 0; i < thinSpikeNumber.length; i++) {
+    for (let i = 0; i < thinSpikeposition.length; i++) {
         let container = document.getElementById(`thinSpikeContainer${i}`);
 
-        for (let j = 0; j < thinSpikeNumber[i]; j++) {
+        for (let j = 0; j < thinSpikePosition[i].length; j++) {
             let div = document.createElement("div");
             div.classList.add("text");
             div.id = `thinSpike${i}${j}`;
             div.innerHTML = thinSpike;
+            div.left = `${thinSpikePosition[i][0]}px`;
+            div.top = `${thinSpikePosition[i][1]}px`;
+            div.transform = `rotate(${thinSpikePosition[i][2]}deg)`;
             container.appendChild(div);
         }
     }
-    for (let i = 0; i < wideSpikeNumber.length; i++) {
+    for (let i = 0; i < wideSpikePosition.length; i++) {
         let container = document.getElementById(`wideSpikeContainer${i}`);
 
-        for (let j = 0; j < wideSpikeNumber[i]; j++) {
+        for (let j = 0; j < wideSpikePosition[i].length; j++) {
             let div = document.createElement("div");
             div.classList.add("text");
             div.id = `wideSpike${i}${j}`;
