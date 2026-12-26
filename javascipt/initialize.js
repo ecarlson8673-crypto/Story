@@ -32,9 +32,9 @@
             div.classList.add("text");
             div.id = `thinSpike${i}${j}`;
             div.innerHTML = thinSpike;
-            div.left = `${thinSpikePosition[i][0]}px`;
-            div.top = `${thinSpikePosition[i][1]}px`;
-            div.transform = `rotate(${thinSpikePosition[i][2]}deg)`;
+            div.style.left = `${thinSpikePosition[i][j][0]}px`;
+            div.style.top = `${thinSpikePosition[i][j][1]}px`;
+            div.style.transform = `rotate(${thinSpikePosition[i][j][2]}deg)`;
             container.appendChild(div);
         }
     }
@@ -46,6 +46,9 @@
             div.classList.add("text");
             div.id = `wideSpike${i}${j}`;
             div.innerHTML = wideSpike;
+            div.style.left = `${wideSpikePosition[i][j][0]}px`;
+            div.style.top = `${wideSpikePosition[i][j][1]}px`;
+            div.style.transform = `rotate(${wideSpikePosition[i][j][2]}deg)`;
             container.appendChild(div);
         }
     }
