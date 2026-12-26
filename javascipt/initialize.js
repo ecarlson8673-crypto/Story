@@ -1,4 +1,8 @@
 {
+
+    document.getElementById("ex").innerHTML = thinSpike;
+
+
     // center game area
     let screenX = window.innerWidth;
     let screenY = window.innerHeight;
