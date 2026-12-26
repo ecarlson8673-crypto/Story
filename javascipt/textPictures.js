@@ -88,3 +88,29 @@ document.getElementById("gravityDirection").innerHTML =
 `<pre>
 -->
 </pre>`
+
+const background1 =
+`<pre>
+        /////
+    /////////////
+//////////////////
+  ///////////
+      /////
+</pre>`;
+
+const background2 =
+`<pre>
+  //////    /////
+///////////////////
+ //////////////
+   ///////
+ //////////
+//////////////
+ //////////
+   ////
+</pre>`;
+
+const background3 =
+`<pre>
+
+</pre>`;
