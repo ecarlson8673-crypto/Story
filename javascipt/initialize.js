@@ -1,8 +1,4 @@
 {
-
-    document.getElementById("ex").innerHTML = thinSpike;
-
-
     // center game area
     let screenX = window.innerWidth;
     let screenY = window.innerHeight;
@@ -28,7 +24,7 @@
     face.style.top = `${faceTop}px`;
 
     // add spikes to spike containers
-    for (let i = 0; i < thinSpikeposition.length; i++) {
+    for (let i = 0; i < thinSpikePosition.length; i++) {
         let container = document.getElementById(`thinSpikeContainer${i}`);
 
         for (let j = 0; j < thinSpikePosition[i].length; j++) {
@@ -39,7 +35,6 @@
             div.style.left = `${thinSpikePosition[i][j][0]}px`;
             div.style.top = `${thinSpikePosition[i][j][1]}px`;
             //div.style.transform = `rotate(${thinSpikePosition[i][j][2]}deg)`;
-            div.style.display = "";
             container.appendChild(div);
         }
     }

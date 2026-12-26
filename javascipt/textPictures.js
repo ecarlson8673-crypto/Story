@@ -89,7 +89,7 @@ document.getElementById("gravityDirection").innerHTML =
 -->
 </pre>`
 
-const background1 =
+const background10 =
 `<pre>
         /////
     /////////////
@@ -98,7 +98,7 @@ const background1 =
       /////
 </pre>`;
 
-const background2 =
+const background11 =
 `<pre>
   //////    /////
 ///////////////////
@@ -110,7 +110,14 @@ const background2 =
    ////
 </pre>`;
 
-const background3 =
+const background12 =
+`<pre>
+  //////
+////////
+ ////
+</pre>`;
+
+const background20 =
 `<pre>
 \\\\\\\
    \\\\\\\\
@@ -122,7 +129,7 @@ const background3 =
 \\
 </pre>`;
 
-const background4 =
+const background21 =
 `<pre>
       \\\\\\\
      \\\\\\\\\\
@@ -131,4 +138,11 @@ const background4 =
 \\\\\\\\\\\\
   \\\\\\\\\
      \\\\
+</pre>`;
+
+const background22 =
+`<pre>
+ \\\\\\
+\\\\\\\\\
+   \\\\
 </pre>`;
